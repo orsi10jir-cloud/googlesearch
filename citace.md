@@ -113,7 +113,21 @@ funkční weby a projekty, takže fakt nevím, jak to mám udělat.
 (odpověď: portfolio na hlavním webu https://orsi10jir-cloud.github.io/)
 ```
 
-### Prompt 10 – stránka o algoritmech (prompt pro GitHub Copilot)
+### Prompt 10 – odkaz na portfolio v Google Search
+
+```
+tak u moje portfolio musí byt skutecne mé portfolijo a ne epox web zkontroluj to a oprav
+(odpověď: odkazy „Portfolio“ a „Moje portfolio“ změněny na https://orsi10jir-cloud.github.io/)
+```
+
+### Prompt 11 – kontrola zadání a úklid
+
+```
+Moje práce zkontroluj jestli videa sedí na zadání a nebo něco chybí … oprav co je potřeba
+(odpověď: smazán nepoužívaný soubor googleserch.html s nefunkčními odkazy, doplněny citace)
+```
+
+### Prompt 12 – stránka o algoritmech (prompt pro GitHub Copilot)
 
 ```
 Vytvoř novou českou, responzivní a přístupnou výukovou stránku algorithms.html
