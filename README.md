@@ -13,6 +13,8 @@ Vlastní front-end pro Google Search, Google Image Search a Google Advanced Sear
 | `images.html` | Google Image Search – dotaz `q` + skryté pole `tbm=isch` |
 | `advanced.html` | Advanced Search – `as_q`, `as_epq`, `as_oq`, `as_eq`, modré tlačítko |
 | `forms.html` | Ukázka formulářových prvků (nefunkční) |
+| `algorithms.html` | Výuková stránka o algoritmech a krátký interaktivní test |
+| `algorithms.js` | Vyhodnocení testu o algoritmech |
 | `styles.css` | Společný stylopis |
 | `citace.md` | [Citace, zdroje a použité prompty](citace.md) |
 
