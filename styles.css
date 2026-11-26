@@ -555,7 +555,16 @@ main {
 }
 
 .symbol-hexagon {
-    clip-path: polygon(20% 0, 80% 0, 100% 50%, 80% 100%, 20% 100%, 0 50%);
+    border: 0;
+    background: transparent;
+    color: #176b87;
+    font-size: 34px;
+    line-height: 27px;
+    text-align: center;
+}
+
+.symbol-hexagon::before {
+    content: "⬡";
 }
 
 .algorithm-note {
